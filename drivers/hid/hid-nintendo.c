@@ -2961,6 +2961,8 @@ static int joycon_suspend(struct hid_device *hdev, pm_message_t message)
 #define NS2_BTN_PRO_GL		BIT(3)
 #define NS2_BTN_PRO_C		NS2_BTN3_C
 
+#define NS2_BTN_GC_B		NS2_BTNR_X
+#define NS2_BTN_GC_X		NS2_BTNR_B
 #define NS2_BTN_GC_HOME		BIT(0)
 #define NS2_BTN_GC_CAPTURE	BIT(1)
 #define NS2_BTN_GC_C		NS2_BTN3_C
@@ -3286,8 +3288,8 @@ static const struct switch2_ctlr_button_mapping ns2_procon_unified_mappings[] = 
 
 static const struct switch2_ctlr_button_mapping ns2_gccon_mappings[] = {
 	{ BTN_SOUTH,	0, NS2_BTNR_A,		},
-	{ BTN_EAST,	0, NS2_BTNR_B,		},
-	{ BTN_NORTH,	0, NS2_BTNR_X,		},
+	{ BTN_EAST,	0, NS2_BTN_GC_B,	},
+	{ BTN_NORTH,	0, NS2_BTN_GC_X,	},
 	{ BTN_WEST,	0, NS2_BTNR_Y,		},
 	{ BTN_TL2,	1, NS2_BTNL_L,		},
 	{ BTN_TR2,	0, NS2_BTNR_R,		},
@@ -3303,8 +3305,8 @@ static const struct switch2_ctlr_button_mapping ns2_gccon_mappings[] = {
 
 static const struct switch2_ctlr_button_mapping ns2_gccon_unified_mappings[] = {
 	{ BTN_SOUTH,	0, NS2_BTN_U1_A,	},
-	{ BTN_EAST,	0, NS2_BTN_U1_B,	},
-	{ BTN_NORTH,	0, NS2_BTN_U1_X,	},
+	{ BTN_NORTH,	0, NS2_BTN_U1_B,	},
+	{ BTN_EAST,	0, NS2_BTN_U1_X,	},
 	{ BTN_WEST,	0, NS2_BTN_U1_Y,	},
 	{ BTN_TL2,	2, NS2_BTN_U3_L,	},
 	{ BTN_TR2,	0, NS2_BTN_U1_R,	},
