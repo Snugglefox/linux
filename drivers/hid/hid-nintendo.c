@@ -2892,10 +2892,10 @@ static int joycon_suspend(struct hid_device *hdev, pm_message_t message)
  * Switch 2 support
  * =============================================================================
  */
-#define NS2_BTNR_B	BIT(0)
+#define NS2_BTNR_X	BIT(0)
 #define NS2_BTNR_A	BIT(1)
 #define NS2_BTNR_Y	BIT(2)
-#define NS2_BTNR_X	BIT(3)
+#define NS2_BTNR_B	BIT(3)
 #define NS2_BTNR_R	BIT(4)
 #define NS2_BTNR_ZR	BIT(5)
 #define NS2_BTNR_PLUS	BIT(6)
@@ -2915,8 +2915,8 @@ static int joycon_suspend(struct hid_device *hdev, pm_message_t message)
 #define NS2_BTN3_SL	BIT(7)
 
 #define NS2_BTN_U1_Y	BIT(0)
-#define NS2_BTN_U1_X	BIT(1)
-#define NS2_BTN_U1_B	BIT(2)
+#define NS2_BTN_U1_B	BIT(1)
+#define NS2_BTN_U1_X	BIT(2)
 #define NS2_BTN_U1_A	BIT(3)
 #define NS2_BTN_U1_SR	BIT(4)
 #define NS2_BTN_U1_SL	BIT(5)
